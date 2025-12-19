@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ملفي الشخصي - CodeMaster</title>
+    <link rel="stylesheet" href="/static/css/modern-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-background">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <nav class="modern-navbar glass-effect">
+        <div class="container nav-container">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <span class="code-symbol">&lt;/&gt;</span>
+                </div>
+                <h1 class="logo-text">CodeMaster</h1>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">الرئيسية</a>
+                <a href="/challenges" class="nav-link">التحديات</a>
+                <a href="/profile" class="nav-link active">ملفي</a>
+            </div>
+            <div class="nav-stats">
+                <div class="stat-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <span id="progress-text">0/25</span>
+                </div>
+                <div class="stat-badge gold">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24l-7.19-.61z"/>
+                    </svg>
+                    <span id="points-text">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="profile-page">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">ملفي <span class="gradient-text">الشخصي</span></h1>
+                <p class="page-description">تتبع تقدمك وإنجازاتك في رحلة تعلم البرمجة</p>
+            </div>
+
+            <div class="profile-grid">
+                <div class="profile-card glass-effect">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                            </svg>
+                        </div>
+                        <div class="profile-info">
+                            <h2>مبرمج Python</h2>
+                            <p>عضو منذ اليوم</p>
+                        </div>
+                    </div>
+                    <div class="profile-stats">
+                        <div class="profile-stat">
+                            <div class="profile-stat-number" id="completed-count">0</div>
+                            <div class="profile-stat-label">تحديات مكتملة</div>
+                        </div>
+                        <div class="profile-stat">
+                            <div class="profile-stat-number" id="total-points">0</div>
+                            <div class="profile-stat-label">إجمالي النقاط</div>
+                        </div>
+                        <div class="profile-stat">
+                            <div class="profile-stat-number" id="completion-percentage">0%</div>
+                            <div class="profile-stat-label">نسبة الإنجاز</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="progress-card glass-effect">
+                    <div class="card-header">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                        <h3>التقدم الكلي</h3>
+                    </div>
+                    <div class="progress-content">
+                        <div class="circular-progress">
+                            <svg class="progress-ring" width="200" height="200">
+                                <circle class="progress-ring-bg" cx="100" cy="100" r="85"/>
+                                <circle class="progress-ring-fill" cx="100" cy="100" r="85" id="progress-ring"/>
+                            </svg>
+                            <div class="progress-text">
+                                <span class="progress-number" id="progress-number">0</span>
+                                <span class="progress-label">من 25</span>
+                            </div>
+                        </div>
+                        <p class="progress-message" id="progress-message">ابدأ رحلتك الآن!</p>
+                    </div>
+                </div>
+
+                <div class="achievements-card glass-effect">
+                    <div class="card-header">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <h3>الإنجازات</h3>
+                    </div>
+                    <div class="achievements-grid" id="achievements-grid">
+                        <div class="achievement locked">
+                            <div class="achievement-icon">🎯</div>
+                            <div class="achievement-info">
+                                <h4>البداية</h4>
+                                <p>أكمل أول تحدي</p>
+                            </div>
+                        </div>
+                        <div class="achievement locked">
+                            <div class="achievement-icon">🚀</div>
+                            <div class="achievement-info">
+                                <h4>المتحمس</h4>
+                                <p>أكمل 5 تحديات</p>
+                            </div>
+                        </div>
+                        <div class="achievement locked">
+                            <div class="achievement-icon">⭐</div>
+                            <div class="achievement-info">
+                                <h4>النجم الصاعد</h4>
+                                <p>أكمل 10 تحديات</p>
+                            </div>
+                        </div>
+                        <div class="achievement locked">
+                            <div class="achievement-icon">👑</div>
+                            <div class="achievement-info">
+                                <h4>المحترف</h4>
+                                <p>أكمل 20 تحدياً</p>
+                            </div>
+                        </div>
+                        <div class="achievement locked">
+                            <div class="achievement-icon">🏆</div>
+                            <div class="achievement-info">
+                                <h4>البطل</h4>
+                                <p>أكمل جميع التحديات</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="difficulty-breakdown-card glass-effect">
+                    <div class="card-header">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                        <h3>التقدم حسب المستوى</h3>
+                    </div>
+                    <div class="difficulty-bars">
+                        <div class="difficulty-bar-item">
+                            <div class="difficulty-bar-header">
+                                <span class="difficulty-label beginner-color">مبتدئ</span>
+                                <span class="difficulty-count" id="beginner-count">0/8</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill beginner-bg" id="beginner-progress" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="difficulty-bar-item">
+                            <div class="difficulty-bar-header">
+                                <span class="difficulty-label intermediate-color">متوسط</span>
+                                <span class="difficulty-count" id="intermediate-count">0/9</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill intermediate-bg" id="intermediate-progress" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="difficulty-bar-item">
+                            <div class="difficulty-bar-header">
+                                <span class="difficulty-label advanced-color">متقدم</span>
+                                <span class="difficulty-count" id="advanced-count">0/8</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill advanced-bg" id="advanced-progress" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-activity-card glass-effect">
+                    <div class="card-header">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <h3>النشاط الأخير</h3>
+                    </div>
+                    <div class="activity-list" id="activity-list">
+                        <div class="no-activity">
+                            <p>لا يوجد نشاط حتى الآن. ابدأ بحل تحدي!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="actions-card glass-effect">
+                <button id="reset-progress-btn" class="btn btn-danger btn-large">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                    </svg>
+                    <span>إعادة تعيين التقدم</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="modern-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <span class="code-symbol">&lt;/&gt;</span>
+                    </div>
+                    <span class="logo-text">CodeMaster</span>
+                </div>
+                <p class="footer-text">منصة تطوير مهارات البرمجة - بناها المبرمجون للمبرمجين</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CodeMaster. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/profile.js"></script>
+</body>
+</html>

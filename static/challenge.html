@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التحدي - CodeMaster</title>
+    <link rel="stylesheet" href="/static/css/modern-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/theme/material-ocean.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-background">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <nav class="modern-navbar glass-effect">
+        <div class="container nav-container">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <span class="code-symbol">&lt;/&gt;</span>
+                </div>
+                <h1 class="logo-text">CodeMaster</h1>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">الرئيسية</a>
+                <a href="/challenges" class="nav-link">التحديات</a>
+                <a href="/profile" class="nav-link">ملفي</a>
+            </div>
+            <div class="nav-stats">
+                <div class="stat-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <span id="progress-text">0/25</span>
+                </div>
+                <div class="stat-badge gold">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24l-7.19-.61z"/>
+                    </svg>
+                    <span id="points-text">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="challenge-page">
+        <div class="container">
+            <a href="/challenges" class="back-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+                <span>العودة إلى التحديات</span>
+            </a>
+
+            <div class="challenge-header-card glass-effect">
+                <div class="challenge-header-content">
+                    <div class="challenge-title-section">
+                        <h1 class="challenge-title" id="challenge-title">عنوان التحدي</h1>
+                        <p class="challenge-description" id="challenge-description">وصف التحدي</p>
+                    </div>
+                    <div class="challenge-meta">
+                        <span class="challenge-difficulty-badge" id="challenge-difficulty">مبتدئ</span>
+                        <div class="challenge-points-badge">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2L9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24l-7.19-.61z"/>
+                            </svg>
+                            <span id="challenge-points">0</span>
+                            <span>نقطة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="challenge-layout">
+                <div class="challenge-sidebar">
+                    <div class="instructions-card glass-effect">
+                        <div class="card-header">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                            <h3>التعليمات</h3>
+                        </div>
+                        <div class="instructions-content" id="challenge-instructions">
+                            <p>جاري تحميل التعليمات...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="challenge-main">
+                    <div class="editor-card glass-effect">
+                        <div class="editor-header">
+                            <div class="editor-title">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                                </svg>
+                                <h3>محرر الأكواد</h3>
+                            </div>
+                            <button id="reset-code-btn" class="btn btn-secondary btn-small">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                                </svg>
+                                <span>إعادة تعيين</span>
+                            </button>
+                        </div>
+                        <div class="editor-wrapper">
+                            <textarea id="code-editor"></textarea>
+                        </div>
+                        <div class="editor-actions">
+                            <button id="run-code-btn" class="btn btn-primary btn-large">
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                                <span>تشغيل الكود</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="results-section" class="results-card glass-effect" style="display: none;">
+                        <div class="results-header">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                            <h3>نتائج التنفيذ</h3>
+                        </div>
+                        <div id="results-content"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="modern-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <span class="code-symbol">&lt;/&gt;</span>
+                    </div>
+                    <span class="logo-text">CodeMaster</span>
+                </div>
+                <p class="footer-text">منصة تطوير مهارات البرمجة - بناها المبرمجون للمبرمجين</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CodeMaster. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/python/python.min.js"></script>
+    <script src="/static/js/challenge.js"></script>
+</body>
+</html>

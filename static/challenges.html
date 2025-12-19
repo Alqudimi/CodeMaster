@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التحديات - CodeMaster</title>
+    <link rel="stylesheet" href="/static/css/modern-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-background">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <nav class="modern-navbar glass-effect">
+        <div class="container nav-container">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <span class="code-symbol">&lt;/&gt;</span>
+                </div>
+                <h1 class="logo-text">CodeMaster</h1>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">الرئيسية</a>
+                <a href="/challenges" class="nav-link active">التحديات</a>
+                <a href="/profile" class="nav-link">ملفي</a>
+            </div>
+            <div class="nav-stats">
+                <div class="stat-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <span id="progress-text">0/25</span>
+                </div>
+                <div class="stat-badge gold">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24l-7.19-.61z"/>
+                    </svg>
+                    <span id="points-text">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="challenges-page">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">استكشف <span class="gradient-text">التحديات</span></h1>
+                <p class="page-description">اختر التحدي المناسب لمستواك وابدأ رحلتك في تطوير مهاراتك البرمجية</p>
+            </div>
+
+            <div class="filter-section glass-effect">
+                <div class="filter-group">
+                    <label class="filter-label">المستوى:</label>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">
+                            <span>الكل</span>
+                            <span class="filter-count" id="count-all">25</span>
+                        </button>
+                        <button class="filter-btn" data-filter="مبتدئ">
+                            <span>مبتدئ</span>
+                            <span class="filter-count" id="count-beginner">0</span>
+                        </button>
+                        <button class="filter-btn" data-filter="متوسط">
+                            <span>متوسط</span>
+                            <span class="filter-count" id="count-intermediate">0</span>
+                        </button>
+                        <button class="filter-btn" data-filter="متقدم">
+                            <span>متقدم</span>
+                            <span class="filter-count" id="count-advanced">0</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="M21 21l-4.35-4.35"/>
+                    </svg>
+                    <input type="text" id="search-input" placeholder="ابحث عن تحدي..." class="search-input">
+                </div>
+            </div>
+
+            <div id="challenges-container" class="challenges-grid">
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>جاري تحميل التحديات...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="modern-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <span class="code-symbol">&lt;/&gt;</span>
+                    </div>
+                    <span class="logo-text">CodeMaster</span>
+                </div>
+                <p class="footer-text">منصة تطوير مهارات البرمجة - بناها المبرمجون للمبرمجين</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CodeMaster. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/challenges.js"></script>
+</body>
+</html>

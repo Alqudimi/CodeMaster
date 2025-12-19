@@ -1,0 +1,5112 @@
+/* ======================
+   Responsive Enhancements
+   ====================== */
+
+/* Tablet (768px - 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .container {
+        padding: 0 2rem;
+        max-width: 100%;
+    }
+    
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    
+    .hero-visual {
+        max-width: 600px;
+        margin: 0 auto;
+        order: -1;
+    }
+    
+    .hero-text {
+        text-align: center;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+    
+    .stats-row {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+    
+    .stat-divider {
+        display: none;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .difficulty-cards {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .challenge-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .challenge-sidebar {
+        order: 2;
+    }
+    
+    .challenge-main {
+        order: 1;
+    }
+    
+    .profile-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .profile-card {
+        grid-column: span 2;
+    }
+    
+    .achievements-card {
+        grid-column: span 2;
+    }
+    
+    .challenges-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .CodeMirror {
+        height: 400px;
+    }
+    
+    .editor-actions {
+        display: flex;
+        justify-content: center;
+    }
+    
+    .btn-large {
+        padding: 0.875rem 2rem;
+        font-size: 1rem;
+    }
+    
+    .challenge-header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+    
+    .challenge-meta {
+        flex-direction: row;
+        align-self: flex-start;
+        gap: 1rem;
+    }
+    
+    .nav-container {
+        padding: 0 1rem;
+    }
+    
+    .nav-links {
+        gap: 0.25rem;
+    }
+    
+    .nav-link {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Large Mobile (576px - 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-description {
+        font-size: 1.1rem;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+    
+    .page-title {
+        font-size: 2.5rem;
+    }
+    
+    .challenge-title {
+        font-size: 2rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .difficulty-cards {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .challenges-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .filter-section {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.5rem;
+    }
+    
+    .filter-group {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .filter-buttons {
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .filter-btn {
+        flex: 1;
+        justify-content: center;
+    }
+    
+    .search-box {
+        width: 100%;
+    }
+    
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-card {
+        grid-column: span 1;
+    }
+    
+    .achievements-card {
+        grid-column: span 1;
+    }
+    
+    .profile-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+    
+    .profile-stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
+    .circular-progress {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .progress-ring {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .progress-ring-bg,
+    .progress-ring-fill {
+        cx: 75;
+        cy: 75;
+        r: 60;
+    }
+    
+    .CodeMirror {
+        height: 350px;
+        font-size: 14px;
+    }
+    
+    .instructions-content {
+        font-size: 0.95rem;
+    }
+    
+    .editor-header {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+    
+    .editor-actions {
+        padding: 1rem;
+    }
+    
+    .btn-large {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .nav-container {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    
+    .logo-section {
+        flex: 1;
+    }
+    
+    .nav-stats {
+        justify-content: flex-end;
+        flex: 1;
+    }
+}
+
+/* Small Mobile (320px - 575px) */
+@media (max-width: 575px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .hero-section {
+        padding: 4rem 0;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+        line-height: 1.3;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn-large {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 0.5rem;
+    }
+    
+    .stats-row {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: center;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .stat-divider {
+        display: none;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .feature-card {
+        padding: 1.5rem;
+    }
+    
+    .difficulty-cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .difficulty-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .difficulty-title {
+        font-size: 1.3rem;
+    }
+    
+    .difficulty-number {
+        font-size: 1.5rem;
+    }
+    
+    .cta-card {
+        padding: 2rem 1rem;
+    }
+    
+    .cta-title {
+        font-size: 1.8rem;
+    }
+    
+    .cta-description {
+        font-size: 1.1rem;
+    }
+    
+    /* Challenges Page */
+    .page-header {
+        margin-bottom: 2rem;
+    }
+    
+    .filter-section {
+        padding: 1rem;
+    }
+    
+    .filter-group {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+    
+    .filter-label {
+        font-size: 1rem;
+    }
+    
+    .filter-buttons {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+    
+    .filter-btn {
+        flex: 1;
+        min-width: calc(50% - 0.5rem);
+        padding: 0.5rem 0.75rem;
+        font-size: 0.9rem;
+    }
+    
+    .search-box {
+        width: 100%;
+        min-width: auto;
+    }
+    
+    .challenges-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .challenge-card {
+        padding: 1.5rem;
+    }
+    
+    .challenge-card-title {
+        font-size: 1.1rem;
+    }
+    
+    .challenge-card-description {
+        font-size: 0.9rem;
+    }
+    
+    /* Challenge Detail Page */
+    .challenge-page {
+        padding: 1rem 0 4rem;
+    }
+    
+    .back-link {
+        margin-bottom: 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .challenge-header-card {
+        padding: 1.5rem;
+    }
+    
+    .challenge-title {
+        font-size: 1.5rem;
+    }
+    
+    .challenge-description {
+        font-size: 1rem;
+    }
+    
+    .challenge-header-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .challenge-meta {
+        flex-direction: row;
+        align-self: flex-start;
+        gap: 0.75rem;
+    }
+    
+    .challenge-difficulty-badge,
+    .challenge-points-badge {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+    
+    .challenge-layout {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .instructions-card {
+        padding: 1rem;
+    }
+    
+    .card-header {
+        margin-bottom: 1rem;
+    }
+    
+    .card-header h3 {
+        font-size: 1.1rem;
+    }
+    
+    .instructions-content {
+        font-size: 0.9rem;
+    }
+    
+    .instructions-content pre {
+        padding: 0.75rem;
+        font-size: 0.85rem;
+    }
+    
+    .editor-card {
+        border-radius: 12px;
+    }
+    
+    .editor-header {
+        padding: 0.75rem 1rem;
+    }
+    
+    .editor-title h3 {
+        font-size: 1rem;
+    }
+    
+    .CodeMirror {
+        height: 300px;
+        font-size: 13px;
+    }
+    
+    .editor-actions {
+        padding: 1rem;
+    }
+    
+    .btn-large {
+        width: 100%;
+        padding: 0.75rem 1rem;
+        font-size: 0.95rem;
+    }
+    
+    .results-card {
+        padding: 1rem;
+    }
+    
+    .result-title {
+        font-size: 1.1rem;
+    }
+    
+    .result-message {
+        font-size: 0.9rem;
+    }
+    
+    .test-case-card {
+        padding: 1rem;
+    }
+    
+    /* Profile Page */
+    .profile-page {
+        padding: 2rem 0 4rem;
+    }
+    
+    .profile-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .profile-card {
+        padding: 1.5rem;
+    }
+    
+    .profile-header {
+        gap: 1rem;
+    }
+    
+    .profile-avatar {
+        width: 60px;
+        height: 60px;
+        border-radius: 15px;
+        font-size: 1.5rem;
+    }
+    
+    .profile-info h2 {
+        font-size: 1.3rem;
+    }
+    
+    .profile-info p {
+        font-size: 0.9rem;
+    }
+    
+    .profile-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.75rem;
+    }
+    
+    .profile-stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .profile-stat-label {
+        font-size: 0.8rem;
+    }
+    
+    .progress-card {
+        padding: 1.5rem;
+    }
+    
+    .circular-progress {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 1rem;
+    }
+    
+    .progress-ring {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .progress-ring-bg,
+    .progress-ring-fill {
+        cx: 60;
+        cy: 60;
+        r: 50;
+    }
+    
+    .progress-number {
+        font-size: 2rem;
+    }
+    
+    .progress-label {
+        font-size: 0.85rem;
+    }
+    
+    .achievements-card {
+        padding: 1.5rem;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+    
+    .achievement {
+        padding: 1rem;
+    }
+    
+    .achievement-icon {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .difficulty-breakdown-card,
+    .recent-activity-card {
+        padding: 1.5rem;
+    }
+    
+    .difficulty-bar-header {
+        margin-bottom: 0.5rem;
+    }
+    
+    .difficulty-label,
+    .difficulty-count {
+        font-size: 0.9rem;
+    }
+    
+    .progress-bar {
+        height: 10px;
+    }
+    
+    .activity-item {
+        padding: 0.75rem;
+    }
+    
+    .activity-title {
+        font-size: 0.9rem;
+    }
+    
+    .activity-time {
+        font-size: 0.8rem;
+    }
+    
+    .actions-card {
+        padding: 1.5rem;
+        margin-top: 1.5rem;
+    }
+    
+    /* Navigation */
+    .modern-navbar {
+        padding: 0.75rem 0;
+    }
+    
+    .nav-container {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+    
+    .logo-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+    
+    .logo-text {
+        font-size: 1.2rem;
+    }
+    
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-around;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 0.5rem;
+    }
+    
+    .nav-link {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.85rem;
+        flex: 1;
+        text-align: center;
+    }
+    
+    .nav-stats {
+        order: 2;
+        flex: 1;
+        justify-content: flex-end;
+    }
+    
+    .stat-badge {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+    
+    .stat-badge svg {
+        width: 16px;
+        height: 16px;
+    }
+    
+    /* Footer */
+    .modern-footer {
+        padding: 2rem 0;
+    }
+    
+    .footer-text {
+        font-size: 0.85rem;
+    }
+    
+    .footer-bottom p {
+        font-size: 0.8rem;
+    }
+}
+
+/* Extra Small Mobile (max-width: 320px) */
+@media (max-width: 320px) {
+    .hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .hero-description {
+        font-size: 0.9rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .page-title {
+        font-size: 1.8rem;
+    }
+    
+    .btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .filter-btn {
+        min-width: 100%;
+    }
+    
+    .challenge-card-title {
+        font-size: 1rem;
+    }
+    
+    .challenge-card-description {
+        font-size: 0.85rem;
+    }
+    
+    .profile-stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .achievement-icon {
+        font-size: 1.8rem;
+    }
+    
+    .achievement-info h4 {
+        font-size: 0.9rem;
+    }
+    
+    .achievement-info p {
+        font-size: 0.8rem;
+    }
+}
+
+/* Landscape Mode Optimization */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        padding: 2rem 0;
+    }
+    
+    .hero-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-description {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero-buttons {
+        margin-bottom: 1.5rem;
+    }
+    
+    .CodeMirror {
+        height: 250px;
+    }
+    
+    .challenge-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .challenge-sidebar {
+        max-height: 500px;
+        overflow-y: auto;
+    }
+    
+    .profile-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+}
+
+/* High DPI Screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .glass-effect {
+        backdrop-filter: blur(30px);
+    }
+    
+    .gradient-orb {
+        filter: blur(100px);
+    }
+    
+    .btn {
+        border-radius: 14px;
+    }
+    
+    .feature-card,
+    .difficulty-card,
+    .challenge-card {
+        border-radius: 18px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .animated-background,
+    .modern-navbar,
+    .nav-links,
+    .hero-buttons,
+    .filter-section,
+    .search-box,
+    .editor-actions,
+    .actions-card,
+    .modern-footer {
+        display: none !important;
+    }
+    
+    body {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .glass-effect {
+        background: white !important;
+        border: 1px solid #ddd !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+    }
+    
+    .hero-title,
+    .section-title,
+    .page-title,
+    .challenge-title,
+    .feature-title,
+    .difficulty-title {
+        color: black !important;
+        background: none !important;
+        -webkit-text-fill-color: black !important;
+    }
+    
+    .hero-description,
+    .section-description,
+    .page-description,
+    .challenge-description,
+    .feature-description,
+    .difficulty-desc {
+        color: #666 !important;
+    }
+    
+    .code-content {
+        background: #f5f5f5 !important;
+        border: 1px solid #ddd !important;
+    }
+    
+    .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+    }
+    
+    .challenge-layout {
+        display: block !important;
+    }
+    
+    .instructions-content,
+    .CodeMirror-code {
+        color: black !important;
+    }
+}
+
+
+/* ======================
+   Modern CodeMaster Styles
+   ====================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #6366F1;
+    --primary-light: #818CF8;
+    --primary-dark: #4F46E5;
+    --secondary: #8B5CF6;
+    --accent: #EC4899;
+    --success: #10B981;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+    --dark: #0F172A;
+    --light: #F8FAFC;
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    min-height: 100vh;
+    color: var(--dark);
+    overflow-x: hidden;
+    position: relative;
+}
+
+.animated-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.gradient-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.6;
+    animation: float 20s infinite ease-in-out;
+}
+
+.orb-1 {
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, #6366F1 0%, transparent 70%);
+    top: -200px;
+    right: -200px;
+    animation-delay: 0s;
+}
+
+.orb-2 {
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, #EC4899 0%, transparent 70%);
+    bottom: -150px;
+    left: -150px;
+    animation-delay: 7s;
+}
+
+.orb-3 {
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, #8B5CF6 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation-delay: 14s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translate(0, 0); }
+    25% { transform: translate(100px, -100px); }
+    50% { transform: translate(-50px, 100px); }
+    75% { transform: translate(50px, 50px); }
+}
+
+.glass-effect {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: var(--shadow-xl);
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Navbar */
+.modern-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 1rem 0;
+    animation: slideDown 0.5s ease-out;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-100%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-icon {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+.code-symbol {
+    font-family: 'Fira Code', monospace;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, white, rgba(255, 255, 255, 0.7));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.nav-links {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.nav-link {
+    padding: 0.75rem 1.5rem;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.nav-link.active {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.nav-stats {
+    display: flex;
+    gap: 1rem;
+}
+
+.stat-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50px;
+    color: white;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.stat-badge svg {
+    width: 20px;
+    height: 20px;
+}
+
+.stat-badge.gold {
+    background: linear-gradient(135deg, #F59E0B, #D97706);
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 6rem 0;
+    position: relative;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.hero-text {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.badge-premium {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50px;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.badge-icon {
+    font-size: 1.1rem;
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 900;
+    color: white;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-description {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    font-family: 'Cairo', sans-serif;
+}
+
+.btn-large {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+}
+
+.btn-small {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.6);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, var(--danger), #DC2626);
+    color: white;
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+}
+
+.btn-glow {
+    animation: glow 2s infinite;
+}
+
+@keyframes glow {
+    0%, 100% { box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4); }
+    50% { box-shadow: 0 6px 25px rgba(99, 102, 241, 0.7); }
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+.btn-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Stats Row */
+.stats-row {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 0.25rem;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.stat-divider {
+    width: 2px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Hero Visual */
+.hero-visual {
+    animation: float 6s infinite ease-in-out;
+}
+
+.animate-float {
+    animation: float 6s infinite ease-in-out;
+}
+
+.code-window {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-xl);
+}
+
+.window-header {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.window-dots {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.dot-red { background: #EF4444; }
+.dot-yellow { background: #F59E0B; }
+.dot-green { background: #10B981; }
+
+.window-title {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: 'Fira Code', monospace;
+}
+
+.code-content {
+    background: rgba(15, 23, 42, 0.7);
+    padding: 1.5rem;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.code-content code {
+    color: #E2E8F0;
+}
+
+.code-keyword { color: #C792EA; }
+.code-function { color: #82AAFF; }
+.code-param { color: #F78C6C; }
+.code-number { color: #F78C6C; }
+.code-comment { color: #546E7A; font-style: italic; }
+
+.success-badge {
+    background: linear-gradient(135deg, var(--success), #059669);
+    color: white;
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+}
+
+.success-badge svg {
+    width: 20px;
+    height: 20px;
+}
+/* Features Section */
+.features-section, .difficulty-section {
+    padding: 6rem 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.section-title {
+    font-size: 3rem;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.section-description {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.feature-card {
+    padding: 2rem;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-xl);
+}
+
+.feature-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.feature-icon-wrapper.purple { background: linear-gradient(135deg, #8B5CF6, #6366F1); }
+.feature-icon-wrapper.blue { background: linear-gradient(135deg, #3B82F6, #2563EB); }
+.feature-icon-wrapper.green { background: linear-gradient(135deg, #10B981, #059669); }
+.feature-icon-wrapper.orange { background: linear-gradient(135deg, #F59E0B, #D97706); }
+.feature-icon-wrapper.pink { background: linear-gradient(135deg, #EC4899, #DB2777); }
+.feature-icon-wrapper.cyan { background: linear-gradient(135deg, #06B6D4, #0891B2); }
+
+.feature-icon {
+    width: 30px;
+    height: 30px;
+    color: white;
+}
+
+.feature-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.75rem;
+}
+
+.feature-description {
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.6;
+}
+
+/* Difficulty Cards */
+.difficulty-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.difficulty-card {
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.difficulty-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+}
+
+.difficulty-card.beginner::before {
+    background: linear-gradient(90deg, #10B981, #059669);
+}
+
+.difficulty-card.intermediate::before {
+    background: linear-gradient(90deg, #F59E0B, #D97706);
+}
+
+.difficulty-card.advanced::before {
+    background: linear-gradient(90deg, #EF4444, #DC2626);
+}
+
+.difficulty-card:hover {
+    transform: translateY(-10px);
+}
+
+.difficulty-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.difficulty-card.beginner .difficulty-badge {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10B981;
+}
+
+.difficulty-card.intermediate .difficulty-badge {
+    background: rgba(245, 158, 11, 0.2);
+    color: #F59E0B;
+}
+
+.difficulty-card.advanced .difficulty-badge {
+    background: rgba(239, 68, 68, 0.2);
+    color: #EF4444;
+}
+
+.difficulty-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.75rem;
+}
+
+.difficulty-desc {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 2rem;
+}
+
+.difficulty-stats {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.difficulty-stat {
+    text-align: center;
+}
+
+.difficulty-number {
+    font-size: 2rem;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 0.25rem;
+}
+
+.difficulty-label {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* CTA Section */
+.cta-section {
+    padding: 4rem 0;
+}
+
+.cta-card {
+    padding: 4rem;
+    border-radius: 24px;
+    text-align: center;
+}
+
+.cta-title {
+    font-size: 3rem;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.cta-description {
+    font-size: 1.3rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 2rem;
+}
+
+/* Footer */
+.modern-footer {
+    padding: 3rem 0;
+    text-align: center;
+    color: white;
+}
+
+.footer-content {
+    margin-bottom: 2rem;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.footer-text {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.95rem;
+}
+
+.footer-bottom {
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+}
+
+/* Challenges Page */
+.challenges-page {
+    padding: 3rem 0 6rem;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-title {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.page-description {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.filter-section {
+    padding: 1.5rem;
+    border-radius: 16px;
+    margin-bottom: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.filter-label {
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Cairo', sans-serif;
+}
+
+.filter-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    border-color: var(--primary);
+}
+
+.filter-count {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 0.25rem 0.5rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.75rem 1.25rem;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    min-width: 300px;
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.search-input {
+    flex: 1;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    font-family: 'Cairo', sans-serif;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.challenges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.challenge-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.challenge-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+}
+
+.challenge-card.beginner::before { background: linear-gradient(90deg, #10B981, #059669); }
+.challenge-card.intermediate::before { background: linear-gradient(90deg, #F59E0B, #D97706); }
+.challenge-card.advanced::before { background: linear-gradient(90deg, #EF4444, #DC2626); }
+
+.challenge-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.challenge-card.completed {
+    background: rgba(16, 185, 129, 0.15);
+}
+
+.challenge-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 1rem;
+}
+
+.challenge-card-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.challenge-card.completed .challenge-card-title::before {
+    content: '✓ ';
+    color: var(--success);
+}
+
+.challenge-card-difficulty {
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.challenge-card.beginner .challenge-card-difficulty {
+    background: rgba(16, 185, 129, 0.3);
+    color: #10B981;
+}
+
+.challenge-card.intermediate .challenge-card-difficulty {
+    background: rgba(245, 158, 11, 0.3);
+    color: #F59E0B;
+}
+
+.challenge-card.advanced .challenge-card-difficulty {
+    background: rgba(239, 68, 68, 0.3);
+    color: #EF4444;
+}
+
+.challenge-card-description {
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.challenge-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.challenge-card-points {
+    color: #F59E0B;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.challenge-card-status {
+    color: var(--success);
+    font-weight: 600;
+}
+
+/* Loading */
+.loading-spinner {
+    text-align: center;
+    padding: 4rem;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 1rem;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.loading-spinner p {
+    color: white;
+    font-size: 1.1rem;
+}
+/* Challenge Page */
+.challenge-page {
+    padding: 2rem 0 6rem;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.back-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.back-link svg {
+    width: 20px;
+    height: 20px;
+}
+
+.challenge-header-card {
+    padding: 2rem;
+    border-radius: 16px;
+    margin-bottom: 2rem;
+}
+
+.challenge-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 2rem;
+}
+
+.challenge-title-section {
+    flex: 1;
+}
+
+.challenge-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 0.75rem;
+}
+
+.challenge-description {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.challenge-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: end;
+}
+
+.challenge-difficulty-badge {
+    padding: 0.6rem 1.2rem;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.challenge-difficulty-badge.مبتدئ {
+    background: rgba(16, 185, 129, 0.3);
+    color: #10B981;
+}
+
+.challenge-difficulty-badge.متوسط {
+    background: rgba(245, 158, 11, 0.3);
+    color: #F59E0B;
+}
+
+.challenge-difficulty-badge.متقدم {
+    background: rgba(239, 68, 68, 0.3);
+    color: #EF4444;
+}
+.challenge-difficulty-badge.خبير {
+    background: rgba(239, 68, 68, 0.3);
+    color: #BCA25E;
+}
+
+.challenge-points-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    background: rgba(245, 158, 11, 0.2);
+    border-radius: 12px;
+    color: #F59E0B;
+    font-weight: 700;
+}
+
+.challenge-points-badge svg {
+    width: 20px;
+    height: 20px;
+}
+
+.challenge-layout {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 2rem;
+}
+
+.challenge-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.instructions-card {
+    padding: 1.5rem;
+    border-radius: 16px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.card-header svg {
+    width: 24px;
+    height: 24px;
+}
+
+.card-header h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.instructions-content {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.8;
+}
+
+.instructions-content h2 {
+    color: white;
+    font-size: 1.2rem;
+    margin: 1.5rem 0 0.75rem;
+}
+
+.instructions-content ul {
+    margin-right: 1.5rem;
+}
+
+.instructions-content li {
+    margin-bottom: 0.5rem;
+}
+
+.instructions-content pre {
+    background: rgba(15, 23, 42, 0.5);
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 1rem 0;
+    font-family: 'Fira Code', monospace;
+}
+
+.instructions-content code {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-family: 'Fira Code', monospace;
+    color: #FFD700;
+}
+
+.challenge-main {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.editor-card {
+    padding: 0;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.editor-header {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.editor-title {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: white;
+}
+
+.editor-title svg {
+    width: 24px;
+    height: 24px;
+}
+
+.editor-title h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.editor-wrapper {
+    border: none;
+}
+
+.CodeMirror {
+    height: 500px;
+    font-size: 15px;
+    font-family: 'Fira Code', monospace;
+}
+
+.editor-actions {
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.results-card {
+    padding: 1.5rem;
+    border-radius: 16px;
+}
+
+.results-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.results-header svg {
+    width: 24px;
+    height: 24px;
+}
+
+.results-header h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.result-success-card {
+    background: rgba(16, 185, 129, 0.2);
+    border: 2px solid #10B981;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.result-error-card {
+    background: rgba(239, 68, 68, 0.2);
+    border: 2px solid #EF4444;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.result-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.result-success-card .result-title {
+    color: #10B981;
+}
+
+.result-error-card .result-title {
+    color: #EF4444;
+}
+
+.result-message {
+    color: white;
+    line-height: 1.6;
+}
+
+.test-results {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.test-case-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1.25rem;
+    border-right: 4px solid transparent;
+}
+
+.test-case-card.passed {
+    border-right-color: #10B981;
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.test-case-card.failed {
+    border-right-color: #EF4444;
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.test-case-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: white;
+}
+
+.test-status.passed {
+    color: #10B981;
+}
+
+.test-status.failed {
+    color: #EF4444;
+}
+
+.test-details {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+.test-details div {
+    margin-bottom: 0.5rem;
+}
+
+/* Profile Page */
+.profile-page {
+    padding: 3rem 0 6rem;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.profile-card {
+    padding: 2rem;
+    border-radius: 16px;
+    grid-column: span 2;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+}
+
+.profile-avatar svg {
+    width: 40px;
+    height: 40px;
+}
+
+.profile-info h2 {
+    color: white;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.profile-info p {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.profile-stat {
+    text-align: center;
+}
+
+.profile-stat-number {
+    font-size: 3rem;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.profile-stat-label {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+}
+
+.progress-card {
+    padding: 2rem;
+    border-radius: 16px;
+}
+
+.progress-content {
+    text-align: center;
+}
+
+.circular-progress {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 2rem;
+}
+
+.progress-ring {
+    transform: rotate(-90deg);
+}
+
+.progress-ring-bg {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.2);
+    stroke-width: 12;
+}
+
+.progress-ring-fill {
+    fill: none;
+    stroke: url(#progressGradient);
+    stroke-width: 12;
+    stroke-linecap: round;
+    stroke-dasharray: 534;
+    stroke-dashoffset: 534;
+    transition: stroke-dashoffset 1s ease;
+}
+
+.progress-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.progress-number {
+    font-size: 3rem;
+    font-weight: 900;
+    color: white;
+    display: block;
+}
+
+.progress-label {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+}
+
+.progress-message {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.achievements-card {
+    padding: 2rem;
+    border-radius: 16px;
+    grid-column: span 2;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.achievement {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.achievement:not(.locked):hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.achievement.locked {
+    opacity: 0.5;
+    filter: grayscale(100%);
+}
+
+.achievement-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.achievement-info h4 {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.achievement-info p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+}
+
+.difficulty-breakdown-card {
+    padding: 2rem;
+    border-radius: 16px;
+}
+
+.difficulty-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.difficulty-bar-item {
+    width: 100%;
+}
+
+.difficulty-bar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.difficulty-label {
+    font-weight: 700;
+}
+
+.beginner-color { color: #10B981; }
+.intermediate-color { color: #F59E0B; }
+.advanced-color { color: #EF4444; }
+
+.difficulty-count {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 600;
+}
+
+.progress-bar {
+    height: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 50px;
+    transition: width 0.5s ease;
+}
+
+.beginner-bg { background: linear-gradient(90deg, #10B981, #059669); }
+.intermediate-bg { background: linear-gradient(90deg, #F59E0B, #D97706); }
+.advanced-bg { background: linear-gradient(90deg, #EF4444, #DC2626); }
+
+.recent-activity-card {
+    padding: 2rem;
+    border-radius: 16px;
+}
+
+.activity-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.activity-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border-right: 3px solid var(--primary);
+}
+
+.activity-title {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.activity-time {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.85rem;
+}
+
+.no-activity {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.actions-card {
+    margin-top: 2rem;
+    padding: 2rem;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .challenge-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-card {
+        grid-column: span 1;
+    }
+    
+    .achievements-card {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    
+    .hero-visual {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .stats-row {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .page-title {
+        font-size: 2.5rem;
+    }
+    
+    .nav-links {
+        display: none;
+    }
+    
+    .nav-stats {
+        gap: 0.5rem;
+    }
+    
+    .stat-badge {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+    }
+    
+    .filter-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .search-box {
+        min-width: auto;
+        width: 100%;
+    }
+    
+    .challenges-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+    }
+    
+    .stats-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .stat-divider {
+        display: none;
+    }
+    
+    .cta-title {
+        font-size: 2rem;
+    }
+    
+    .challenge-header-content {
+        flex-direction: column;
+    }
+    
+    .challenge-meta {
+        align-items: start;
+        flex-direction: row;
+        gap: 0.75rem;
+    }
+}
+
+/* ======================
+   Dynamic Code Editor & Display Enhancements
+   ====================== */
+
+/* Dynamic Code Editor Styling */
+.editor-wrapper {
+    position: relative;
+    min-height: 200px;
+    max-height: 800px;
+    overflow: auto;
+    transition: all 0.3s ease;
+    background: rgba(15, 23, 42, 0.8);
+}
+
+.CodeMirror {
+    height: auto !important;
+    min-height: 300px;
+    max-height: 700px;
+    font-family: 'Fira Code', 'Cascadia Code', 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    transition: all 0.3s ease;
+    background: transparent !important;
+}
+
+/* Responsive CodeMirror Font Sizes */
+@media (max-width: 768px) {
+    .CodeMirror {
+        font-size: 14px;
+        min-height: 250px;
+        max-height: 500px;
+    }
+}
+
+@media (max-width: 480px) {
+    .CodeMirror {
+        font-size: 13px;
+        min-height: 200px;
+        max-height: 400px;
+    }
+}
+
+/* Auto-expanding textarea fallback */
+#code-editor {
+    width: 100%;
+    min-height: 300px;
+    max-height: 700px;
+    resize: vertical;
+    font-family: 'Fira Code', monospace;
+    font-size: 15px;
+    line-height: 1.5;
+    background: #0F172A;
+    color: #E2E8F0;
+    border: none;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+/* Code Content Styling for Dynamic Height */
+.code-content {
+    max-height: 500px;
+    overflow-y: auto;
+    background: rgba(15, 23, 42, 0.8);
+    padding: 1.5rem;
+    font-family: 'Fira Code', monospace;
+    font-size: 15px;
+    line-height: 1.6;
+    border-radius: 0 0 12px 12px;
+    transition: all 0.3s ease;
+}
+
+.code-content pre {
+    margin: 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+/* Dynamic Code Lines */
+.code-line {
+    display: block;
+    min-height: 1.5em;
+    padding: 0 0.5rem;
+    position: relative;
+    counter-increment: line;
+}
+
+.code-line::before {
+    content: counter(line);
+    position: absolute;
+    right: -2.5rem;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 0.9em;
+    width: 2rem;
+    text-align: left;
+}
+
+/* Code Syntax Highlighting for Dynamic Content */
+.code-content code {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    white-space: pre;
+    tab-size: 4;
+    -moz-tab-size: 4;
+    -o-tab-size: 4;
+}
+
+/* Dynamic Code Syntax Colors */
+.code-keyword { color: #C792EA; font-weight: bold; }
+.code-function { color: #82AAFF; }
+.code-param { color: #F78C6C; }
+.code-number { color: #F78C6C; }
+.code-string { color: #C3E88D; }
+.code-comment { color: #546E7A; font-style: italic; }
+.code-operator { color: #89DDFF; }
+.code-variable { color: #FFCB6B; }
+.code-class { color: #FFCB6B; font-weight: bold; }
+.code-builtin { color: #FF5370; }
+.code-constant { color: #F78C6C; font-weight: bold; }
+.code-type { color: #FFCB6B; }
+
+/* Scrollbar Styling for Code Areas */
+.code-content::-webkit-scrollbar,
+.CodeMirror-scroll::-webkit-scrollbar,
+#code-editor::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.code-content::-webkit-scrollbar-track,
+.CodeMirror-scroll::-webkit-scrollbar-track,
+#code-editor::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.code-content::-webkit-scrollbar-thumb,
+.CodeMirror-scroll::-webkit-scrollbar-thumb,
+#code-editor::-webkit-scrollbar-thumb {
+    background: rgba(99, 102, 241, 0.5);
+    border-radius: 4px;
+}
+
+.code-content::-webkit-scrollbar-thumb:hover,
+.CodeMirror-scroll::-webkit-scrollbar-thumb:hover,
+#code-editor::-webkit-scrollbar-thumb:hover {
+    background: rgba(99, 102, 241, 0.7);
+}
+
+/* Line Number Styling */
+.CodeMirror-linenumber {
+    color: rgba(255, 255, 255, 0.4) !important;
+    padding-right: 0.5rem !important;
+    min-width: 2.5rem !important;
+    text-align: left !important;
+}
+
+/* Dynamic Code Editor Actions */
+.editor-actions {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    flex-wrap: wrap;
+}
+
+/* Code Results Display */
+.results-content {
+    max-height: 500px;
+    overflow-y: auto;
+    transition: max-height 0.3s ease;
+}
+
+.test-results {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.test-case-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1.25rem;
+    border-right: 4px solid transparent;
+    transition: all 0.3s ease;
+    min-height: 60px;
+}
+
+.test-case-card.expanded {
+    min-height: 100px;
+}
+
+.test-details {
+    max-height: 200px;
+    overflow-y: auto;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    transition: max-height 0.3s ease;
+}
+
+.test-details.expanded {
+    max-height: 400px;
+}
+
+/* Code Output Display */
+.code-output {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.9rem;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    max-height: 300px;
+    overflow-y: auto;
+    border-left: 3px solid var(--primary);
+}
+
+/* Dynamic Code Examples */
+.code-example {
+    background: rgba(15, 23, 42, 0.7);
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    overflow-x: auto;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.code-example pre {
+    margin: 0;
+    min-height: 50px;
+}
+
+.code-example-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.code-example-title {
+    color: white;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.copy-code-btn {
+    background: rgba(99, 102, 241, 0.3);
+    border: none;
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: background 0.3s ease;
+}
+
+.copy-code-btn:hover {
+    background: rgba(99, 102, 241, 0.5);
+}
+
+/* Responsive Code Examples */
+@media (max-width: 768px) {
+    .code-example {
+        margin: 0.75rem 0;
+        padding: 0.75rem;
+    }
+    
+    .code-example-header {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: flex-start;
+    }
+}
+
+/* Instructions Content with Dynamic Code Blocks */
+.instructions-content {
+    max-height: 600px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+.instructions-content pre {
+    background: rgba(15, 23, 42, 0.7);
+    border-radius: 8px;
+    padding: 1rem;
+    overflow-x: auto;
+    margin: 1rem 0;
+    max-height: 300px;
+    transition: max-height 0.3s ease;
+}
+
+.instructions-content pre.expanded {
+    max-height: 500px;
+}
+
+.instructions-content code {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-family: 'Fira Code', monospace;
+    color: #FFD700;
+    font-size: 0.9em;
+    word-break: break-word;
+    white-space: pre-wrap;
+}
+
+/* Code Expand/Collapse Controls */
+.code-expand-btn {
+    display: none;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.code-expand-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+    .code-expand-btn {
+        display: inline-block;
+    }
+}
+
+/* Dynamic Code Editor Sizing Classes */
+.editor-small {
+    height: 200px !important;
+    max-height: 200px;
+}
+
+.editor-medium {
+    height: 400px !important;
+    max-height: 400px;
+}
+
+.editor-large {
+    height: 600px !important;
+    max-height: 600px;
+}
+
+.editor-auto {
+    height: auto !important;
+    min-height: 200px;
+}
+
+/* Mobile Optimizations for Code Input */
+@media (max-width: 480px) {
+    #code-editor {
+        font-size: 16px; /* Larger font for mobile typing */
+        min-height: 250px;
+        padding: 1rem;
+    }
+    
+    .CodeMirror {
+        font-size: 16px;
+    }
+    
+    .editor-wrapper {
+        border-radius: 8px;
+    }
+    
+    .editor-actions {
+        position: sticky;
+        bottom: 0;
+        background: rgba(15, 23, 42, 0.95);
+        z-index: 10;
+    }
+}
+
+/* Dark/Light Mode Support */
+@media (prefers-color-scheme: light) {
+    .editor-wrapper,
+    .code-content,
+    .code-example {
+        background: rgba(248, 250, 252, 0.9);
+    }
+    
+    .code-content code {
+        color: #1a202c;
+        background: rgba(0, 0, 0, 0.05);
+    }
+    
+    .CodeMirror {
+        background: rgba(248, 250, 252, 0.9) !important;
+        color: #1a202c;
+    }
+    
+    .code-keyword { color: #805ad5; }
+    .code-function { color: #3182ce; }
+    .code-param { color: #dd6b20; }
+    .code-number { color: #dd6b20; }
+    .code-string { color: #38a169; }
+    .code-comment { color: #718096; }
+}
+
+/* Print Optimizations for Code */
+@media print {
+    .editor-wrapper,
+    .code-content {
+        max-height: none !important;
+        height: auto !important;
+        overflow: visible !important;
+        page-break-inside: avoid;
+    }
+    
+    .CodeMirror {
+        height: auto !important;
+        max-height: none !important;
+    }
+    
+    .code-content pre {
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+}
+
+/* Animation for Code Loading */
+@keyframes code-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.code-loading {
+    animation: code-pulse 1.5s infinite;
+    background: rgba(99, 102, 241, 0.1);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    color: white;
+    font-family: 'Fira Code', monospace;
+}
+
+/* Code Snippet Responsive Design */
+.code-snippet-container {
+    position: relative;
+    margin: 1.5rem 0;
+}
+
+.code-snippet-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(15, 23, 42, 0.9);
+    padding: 0.5rem 1rem;
+    border-radius: 8px 8px 0 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.code-language {
+    color: var(--primary-light);
+    font-family: 'Fira Code', monospace;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.code-snippet-content {
+    max-height: 400px;
+    overflow-y: auto;
+    transition: max-height 0.3s ease;
+}
+
+/* Responsive Adjustments for Code Snippets */
+@media (max-width: 768px) {
+    .code-snippet-content {
+        max-height: 300px;
+    }
+    
+    .code-snippet-toolbar {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: flex-start;
+    }
+}
+
+/* Line Highlighting in Code Editor */
+.CodeMirror-activeline-background {
+    background: rgba(99, 102, 241, 0.1) !important;
+}
+
+.CodeMirror-focused .CodeMirror-activeline-background {
+    background: rgba(99, 102, 241, 0.15) !important;
+}
+
+/* Code Folding Support */
+.CodeMirror-foldmarker {
+    color: var(--primary-light);
+    text-shadow: none;
+    font-family: 'Fira Code', monospace;
+    cursor: pointer;
+}
+
+/* Responsive Code Minimap */
+@media (min-width: 1200px) {
+    .CodeMirror-scroll {
+        max-height: 600px;
+    }
+    
+    .editor-wrapper {
+        max-height: 650px;
+    }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .CodeMirror {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    
+    .editor-actions .btn {
+        padding: 0.75rem 1.5rem;
+        min-height: 44px; /* Minimum touch target size */
+    }
+    
+    .copy-code-btn {
+        padding: 0.5rem 1rem;
+        min-height: 36px;
+    }
+}
+
+
+/* ======================
+   Challenge Page Responsive Styles
+   ====================== */
+
+/* Challenge Page Base Adjustments */
+.challenge-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.challenge-page .container {
+    flex: 1;
+    width: 100%;
+    padding: 1rem;
+}
+
+/* Challenge Header Responsive */
+.challenge-header-card {
+    margin-bottom: 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.challenge-header-content {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.challenge-title-section {
+    overflow: hidden;
+}
+
+.challenge-title {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+.challenge-description {
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    word-break: break-word;
+}
+
+.challenge-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: flex-end;
+}
+
+.challenge-difficulty-badge {
+    padding: 0.4rem 1rem;
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    white-space: nowrap;
+    width: fit-content;
+}
+
+.challenge-points-badge {
+    padding: 0.4rem 1rem;
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    white-space: nowrap;
+    width: fit-content;
+}
+
+/* Challenge Layout Grid */
+.challenge-layout {
+    display: grid;
+    grid-template-columns: minmax(300px, 400px) 1fr;
+    gap: clamp(1rem, 2vw, 2rem);
+    margin-bottom: 2rem;
+}
+
+/* Sidebar Responsive */
+.challenge-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: relative;
+}
+
+.instructions-card {
+    height: 100%;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-header {
+    flex-shrink: 0;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-header h3 {
+    font-size: clamp(1rem, 2vw, 1.3rem);
+}
+
+.instructions-content {
+    flex: 1;
+    overflow-y: auto;
+    padding-top: 1rem;
+    font-size: clamp(0.85rem, 1.5vw, 1rem);
+    line-height: 1.7;
+}
+
+.instructions-content h2 {
+    font-size: clamp(1rem, 1.8vw, 1.2rem);
+    margin: 1.25rem 0 0.5rem;
+}
+
+.instructions-content ul,
+.instructions-content ol {
+    padding-right: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.instructions-content li {
+    margin-bottom: 0.5rem;
+}
+
+.instructions-content pre {
+    margin: 1rem 0;
+    font-size: clamp(0.8rem, 1.3vw, 0.9rem);
+    max-height: 300px;
+    overflow: auto;
+}
+
+.instructions-content code {
+    font-size: 0.9em;
+    padding: 0.15rem 0.4rem;
+}
+
+/* Main Content Area */
+.challenge-main {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-width: 0; /* Prevents flex items from overflowing */
+}
+
+.editor-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 500px;
+    height: 100%;
+}
+
+.editor-header {
+    flex-shrink: 0;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.editor-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: clamp(0.9rem, 1.8vw, 1.2rem);
+}
+
+.editor-title svg {
+    width: clamp(20px, 2vw, 24px);
+    height: clamp(20px, 2vw, 24px);
+}
+
+#reset-code-btn {
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    padding: 0.5rem 1rem;
+    white-space: nowrap;
+}
+
+.editor-wrapper {
+    flex: 1;
+    min-height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* CodeMirror Specific Responsive */
+.CodeMirror {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100% !important;
+    font-size: clamp(13px, 1.5vw, 15px);
+    line-height: 1.5;
+}
+
+.CodeMirror-scroll {
+    min-height: 200px;
+    max-height: 600px;
+}
+
+.CodeMirror-lines {
+    padding: 1rem;
+}
+
+.editor-actions {
+    flex-shrink: 0;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+#run-code-btn {
+    min-width: 150px;
+    font-size: clamp(0.9rem, 1.8vw, 1rem);
+    padding: 0.75rem 2rem;
+}
+
+/* Results Section */
+#results-section {
+    margin-top: 1rem;
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.results-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: clamp(0.9rem, 1.8vw, 1.3rem);
+    margin-bottom: 1rem;
+}
+
+.results-header svg {
+    width: clamp(20px, 2vw, 24px);
+    height: clamp(20px, 2vw, 24px);
+}
+
+#results-content {
+    max-height: 500px;
+    overflow-y: auto;
+    font-size: clamp(0.85rem, 1.5vw, 0.95rem);
+}
+
+.test-results {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.test-case-card {
+    padding: 1rem;
+    min-height: 60px;
+}
+
+.test-case-header {
+    font-size: clamp(0.85rem, 1.5vw, 0.95rem);
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.test-details {
+    font-size: clamp(0.8rem, 1.3vw, 0.85rem);
+    line-height: 1.6;
+}
+
+/* Back Link */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.5rem;
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+    width: fit-content;
+}
+
+.back-link svg {
+    width: clamp(18px, 1.8vw, 20px);
+    height: clamp(18px, 1.8vw, 20px);
+}
+
+/* ======================
+   Responsive Breakpoints
+   ====================== */
+
+/* Large Desktop (1200px and above) */
+@media (min-width: 1200px) {
+    .challenge-layout {
+        grid-template-columns: minmax(350px, 450px) 1fr;
+        gap: 2.5rem;
+    }
+    
+    .editor-card {
+        min-height: 600px;
+    }
+    
+    .CodeMirror-scroll {
+        max-height: 700px;
+    }
+}
+
+/* Tablet Landscape (992px - 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .challenge-layout {
+        grid-template-columns: minmax(280px, 350px) 1fr;
+        gap: 1.75rem;
+    }
+    
+    .challenge-title {
+        font-size: 2rem;
+    }
+    
+    .challenge-description {
+        font-size: 1.1rem;
+    }
+    
+    .editor-card {
+        min-height: 550px;
+    }
+}
+
+/* Tablet Portrait (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+    .challenge-page .container {
+        padding: 0.75rem;
+    }
+    
+    .challenge-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .challenge-sidebar {
+        order: 2;
+    }
+    
+    .challenge-main {
+        order: 1;
+    }
+    
+    .challenge-header-content {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .challenge-meta {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 1rem;
+        margin-top: 0.5rem;
+    }
+    
+    .instructions-card {
+        min-height: 350px;
+        max-height: 500px;
+    }
+    
+    .editor-card {
+        min-height: 500px;
+    }
+    
+    .CodeMirror {
+        font-size: 14px;
+    }
+    
+    .editor-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+    }
+    
+    .editor-title {
+        justify-content: center;
+    }
+    
+    #reset-code-btn {
+        align-self: center;
+    }
+    
+    .back-link {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Large Mobile (576px - 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+    .challenge-page {
+        padding: 0.5rem 0 3rem;
+    }
+    
+    .challenge-page .container {
+        padding: 0.5rem;
+    }
+    
+    .challenge-layout {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+    
+    .challenge-header-card {
+        padding: 1.25rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .challenge-title {
+        font-size: 1.75rem;
+        line-height: 1.2;
+    }
+    
+    .challenge-description {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+    
+    .challenge-meta {
+        flex-direction: row;
+        align-items: center;
+        margin-top: 1rem;
+        gap: 0.75rem;
+    }
+    
+    .challenge-difficulty-badge,
+    .challenge-points-badge {
+        padding: 0.35rem 0.75rem;
+        font-size: 0.85rem;
+    }
+    
+    .instructions-card {
+        padding: 1.25rem;
+        min-height: 300px;
+        max-height: 400px;
+    }
+    
+    .instructions-content {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+    
+    .editor-card {
+        border-radius: 12px;
+    }
+    
+    .editor-header {
+        padding: 0.75rem;
+    }
+    
+    .editor-title h3 {
+        font-size: 1.1rem;
+    }
+    
+    #reset-code-btn {
+        padding: 0.4rem 0.75rem;
+        font-size: 0.85rem;
+    }
+    
+    .editor-wrapper {
+        min-height: 350px;
+    }
+    
+    .CodeMirror {
+        font-size: 13px;
+    }
+    
+    #run-code-btn {
+        width: 100%;
+        padding: 0.75rem;
+        font-size: 0.95rem;
+    }
+    
+    .results-card {
+        padding: 1.25rem;
+    }
+    
+    .back-link {
+        padding: 0.5rem 0.75rem;
+        margin-bottom: 1rem;
+    }
+}
+
+/* Small Mobile (320px - 575px) */
+@media (max-width: 575px) {
+    .challenge-page {
+        padding: 0.25rem 0 2.5rem;
+    }
+    
+    .challenge-page .container {
+        padding: 0.25rem;
+    }
+    
+    .challenge-header-card {
+        padding: 1rem;
+        margin-bottom: 1rem;
+        border-radius: 12px;
+    }
+    
+    .challenge-title {
+        font-size: 1.5rem;
+        line-height: 1.2;
+        margin-bottom: 0.5rem;
+    }
+    
+    .challenge-description {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+    
+    .challenge-header-content {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+    
+    .challenge-meta {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+    }
+    
+    .challenge-difficulty-badge,
+    .challenge-points-badge {
+        width: 100%;
+        text-align: center;
+        padding: 0.5rem;
+        font-size: 0.85rem;
+    }
+    
+    .challenge-layout {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .challenge-sidebar {
+        gap: 1rem;
+    }
+    
+    .instructions-card {
+        padding: 1rem;
+        min-height: 250px;
+        max-height: 350px;
+        border-radius: 12px;
+    }
+    
+    .card-header {
+        margin-bottom: 1rem;
+    }
+    
+    .card-header h3 {
+        font-size: 1rem;
+    }
+    
+    .instructions-content {
+        font-size: 0.85rem;
+        line-height: 1.6;
+        padding-right: 0.25rem;
+    }
+    
+    .instructions-content h2 {
+        font-size: 0.95rem;
+        margin: 1rem 0 0.5rem;
+    }
+    
+    .instructions-content ul,
+    .instructions-content ol {
+        padding-right: 1rem;
+    }
+    
+    .instructions-content pre {
+        padding: 0.75rem;
+        font-size: 0.8rem;
+        max-height: 200px;
+        margin: 0.75rem 0;
+    }
+    
+    .instructions-content code {
+        font-size: 0.8em;
+        padding: 0.1rem 0.3rem;
+    }
+    
+    .challenge-main {
+        gap: 1rem;
+    }
+    
+    .editor-card {
+        border-radius: 12px;
+        overflow: hidden;
+        min-height: 400px;
+    }
+    
+    .editor-header {
+        padding: 0.75rem;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+    }
+    
+    .editor-title {
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    
+    .editor-title h3 {
+        font-size: 1rem;
+    }
+    
+    .editor-title svg {
+        width: 18px;
+        height: 18px;
+    }
+    
+    #reset-code-btn {
+        align-self: center;
+        width: 100%;
+        max-width: 200px;
+        padding: 0.5rem;
+        font-size: 0.85rem;
+    }
+    
+    .editor-wrapper {
+        min-height: 300px;
+    }
+    
+    .CodeMirror {
+        font-size: 13px;
+    }
+    
+    .CodeMirror-lines {
+        padding: 0.75rem;
+    }
+    
+    .editor-actions {
+        padding: 0.75rem;
+    }
+    
+    #run-code-btn {
+        width: 100%;
+        padding: 0.75rem;
+        font-size: 0.9rem;
+    }
+    
+    #results-section {
+        margin-top: 0.75rem;
+    }
+    
+    .results-card {
+        padding: 1rem;
+        border-radius: 12px;
+    }
+    
+    .results-header {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    .results-header svg {
+        width: 18px;
+        height: 18px;
+    }
+    
+    #results-content {
+        max-height: 300px;
+        font-size: 0.85rem;
+    }
+    
+    .test-case-card {
+        padding: 0.75rem;
+        border-radius: 8px;
+    }
+    
+    .test-case-header {
+        font-size: 0.85rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+    
+    .test-details {
+        font-size: 0.8rem;
+    }
+    
+    .back-link {
+        padding: 0.5rem 0.75rem;
+        margin-bottom: 0.75rem;
+        font-size: 0.9rem;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .back-link svg {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* Extra Small Mobile (max-width: 360px) */
+@media (max-width: 360px) {
+    .challenge-title {
+        font-size: 1.3rem;
+    }
+    
+    .challenge-description {
+        font-size: 0.9rem;
+    }
+    
+    .challenge-meta {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .challenge-difficulty-badge,
+    .challenge-points-badge {
+        width: 100%;
+        text-align: center;
+        padding: 0.4rem;
+    }
+    
+    .instructions-card {
+        padding: 0.75rem;
+    }
+    
+    .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .editor-header {
+        padding: 0.5rem;
+    }
+    
+    #run-code-btn {
+        padding: 0.6rem;
+        font-size: 0.85rem;
+    }
+    
+    .CodeMirror {
+        font-size: 12px;
+    }
+}
+
+/* Landscape Mode Optimizations */
+@media (max-height: 500px) and (orientation: landscape) {
+    .challenge-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+    
+    .instructions-card,
+    .editor-card {
+        min-height: 300px;
+        max-height: 400px;
+    }
+    
+    .CodeMirror-scroll {
+        max-height: 250px;
+    }
+    
+    .challenge-header-card {
+        padding: 0.75rem;
+    }
+    
+    .challenge-title {
+        font-size: 1.2rem;
+    }
+    
+    .challenge-description {
+        font-size: 0.85rem;
+    }
+}
+
+/* High DPI Screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .challenge-header-card,
+    .instructions-card,
+    .editor-card,
+    .results-card {
+        backdrop-filter: blur(40px);
+    }
+    
+    .CodeMirror {
+        font-weight: 300;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .challenge-page {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .challenge-header-card,
+    .instructions-card,
+    .editor-card,
+    .results-card {
+        background: white !important;
+        border: 1px solid #ddd !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+        break-inside: avoid;
+    }
+    
+    .challenge-title,
+    .card-header h3,
+    .editor-title h3,
+    .results-header h3 {
+        color: black !important;
+    }
+    
+    .challenge-description,
+    .instructions-content,
+    .test-details {
+        color: #333 !important;
+    }
+    
+    .editor-wrapper,
+    #results-section {
+        display: none !important;
+    }
+    
+    .back-link {
+        display: none !important;
+    }
+}
+
+/* Accessibility Improvements */
+@media (prefers-reduced-motion: reduce) {
+    .challenge-header-card,
+    .instructions-card,
+    .editor-card,
+    .results-card,
+    #results-section {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* Dark Mode Enhancements */
+@media (prefers-color-scheme: dark) {
+    .instructions-content code {
+        background: rgba(255, 255, 255, 0.15);
+        color: #FFE082;
+    }
+    
+    .challenge-description {
+        color: rgba(255, 255, 255, 0.9);
+    }
+}
+
+/* Performance Optimizations */
+@media (prefers-contrast: high) {
+    .challenge-header-card,
+    .instructions-card,
+    .editor-card,
+    .results-card {
+        border: 2px solid rgba(255, 255, 255, 0.5);
+    }
+    
+    .CodeMirror {
+        font-weight: 500;
+    }
+}
+
+/* Ultra Wide Screens (1600px+) */
+@media (min-width: 1600px) {
+    .container {
+        max-width: 1600px;
+    }
+
+    .challenge-layout {
+        grid-template-columns: 420px 1fr;
+        gap: 3rem;
+    }
+
+    .challenge-title {
+        font-size: 3rem;
+    }
+
+    .CodeMirror {
+        height: 600px;
+        font-size: 16px;
+    }
+
+    .instructions-content {
+        font-size: 1.05rem;
+    }
+}
+
+/* 4K Screens */
+@media (min-width: 2000px) {
+    body {
+        font-size: 18px;
+    }
+
+    .container {
+        max-width: 1800px;
+    }
+
+    .challenge-layout {
+        grid-template-columns: 480px 1fr;
+    }
+
+    .CodeMirror {
+        height: 700px;
+        font-size: 17px;
+    }
+}
+/* Short Height Screens */
+@media (max-height: 700px) {
+    .CodeMirror {
+        height: 320px;
+    }
+
+    .challenge-page {
+        padding-bottom: 3rem;
+    }
+
+    .instructions-card {
+        max-height: 60vh;
+        overflow-y: auto;
+    }
+}
+html {
+    font-size: clamp(14px, 1vw + 10px, 18px);
+}
+
+.challenge-title {
+    font-size: clamp(1.5rem, 2.5vw, 3rem);
+}
+
+.challenge-description {
+    font-size: clamp(1rem, 1.4vw, 1.3rem);
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+}
+
+pre,
+code {
+    max-width: 100%;
+    overflow-x: auto;
+    word-wrap: break-word;
+}
+
+.challenge-layout,
+.challenge-header-content,
+.editor-header {
+    min-width: 0;
+}
+@media (pointer: coarse) {
+    .btn,
+    .nav-link,
+    .filter-btn {
+        min-height: 44px;
+    }
+
+    .CodeMirror {
+        font-size: 14px;
+    }
+}
+[dir="rtl"] .challenge-layout {
+    direction: rtl;
+}
+
+[dir="rtl"] .test-case-card {
+    border-right-width: 4px;
+    border-left: none;
+}
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .gradient-orb {
+        display: none;
+    }
+}
+.challenge-main {
+    container-type: inline-size;
+}
+
+@container (max-width: 600px) {
+    .editor-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .btn-large {
+        width: 100%;
+    }
+}
+/* ======================
+   Home Page Responsive Styles
+   ====================== */
+
+/* Hero Section Responsive */
+.hero-section {
+    padding: clamp(2rem, 5vw, 6rem) 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 4vw, 4rem);
+    align-items: center;
+}
+
+.hero-text {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.badge-premium {
+    font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+    padding: clamp(0.4rem, 0.8vw, 0.5rem) clamp(0.8rem, 1.5vw, 1rem);
+    margin-bottom: clamp(1rem, 2vw, 1.5rem);
+}
+
+.hero-title {
+    font-size: clamp(2rem, 5vw, 4rem);
+    line-height: 1.2;
+    margin-bottom: clamp(1rem, 2vw, 1.5rem);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.gradient-text {
+    display: inline-block;
+    background-clip: text;
+}
+
+.hero-description {
+    font-size: clamp(1rem, 1.5vw, 1.25rem);
+    line-height: 1.7;
+    margin-bottom: clamp(1.5rem, 3vw, 2rem);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-buttons {
+    display: flex;
+    gap: clamp(0.75rem, 1.5vw, 1rem);
+    margin-bottom: clamp(2rem, 4vw, 3rem);
+    flex-wrap: wrap;
+}
+
+.btn-large {
+    padding: clamp(0.75rem, 1.2vw, 1rem) clamp(1.5rem, 2.5vw, 2.5rem);
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    min-width: fit-content;
+}
+
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(1rem, 2vw, 2rem);
+    align-items: center;
+    text-align: center;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-number {
+    font-size: clamp(2rem, 3vw, 2.5rem);
+    font-weight: 900;
+    color: white;
+    margin-bottom: 0.25rem;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.stat-divider {
+    display: none;
+}
+
+.hero-visual {
+    animation: float 6s infinite ease-in-out;
+    max-width: 100%;
+}
+
+.code-window {
+    border-radius: clamp(12px, 1.5vw, 16px);
+    overflow: hidden;
+    max-width: 100%;
+}
+
+.window-header {
+    padding: clamp(0.5rem, 0.8vw, 0.75rem) clamp(0.75rem, 1vw, 1rem);
+}
+
+.window-dots {
+    gap: clamp(0.3rem, 0.5vw, 0.5rem);
+}
+
+.dot {
+    width: clamp(10px, 1vw, 12px);
+    height: clamp(10px, 1vw, 12px);
+}
+
+.window-title {
+    font-size: clamp(0.8rem, 1vw, 0.9rem);
+}
+
+.code-content {
+    padding: clamp(1rem, 1.5vw, 1.5rem);
+    font-size: clamp(0.8rem, 1vw, 0.9rem);
+    line-height: 1.6;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.code-content pre {
+    margin: 0;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.success-badge {
+    padding: clamp(0.5rem, 0.8vw, 0.75rem) clamp(0.75rem, 1vw, 1rem);
+    font-size: clamp(0.8rem, 1vw, 0.9rem);
+}
+
+.success-badge svg {
+    width: clamp(16px, 1.5vw, 20px);
+    height: clamp(16px, 1.5vw, 20px);
+}
+
+/* Features Section */
+.features-section {
+    padding: clamp(3rem, 5vw, 6rem) 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: clamp(2rem, 4vw, 4rem);
+}
+
+.section-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: clamp(0.75rem, 1.5vw, 1rem);
+    word-wrap: break-word;
+}
+
+.section-description {
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: clamp(1.5rem, 2vw, 2rem);
+}
+
+.feature-card {
+    padding: clamp(1.5rem, 2vw, 2rem);
+    border-radius: clamp(12px, 1.5vw, 16px);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-icon-wrapper {
+    width: clamp(50px, 5vw, 60px);
+    height: clamp(50px, 5vw, 60px);
+    border-radius: clamp(10px, 1.2vw, 12px);
+    margin-bottom: clamp(1rem, 1.5vw, 1.5rem);
+}
+
+.feature-icon {
+    width: clamp(24px, 2.5vw, 30px);
+    height: clamp(24px, 2.5vw, 30px);
+}
+
+.feature-title {
+    font-size: clamp(1.1rem, 1.8vw, 1.3rem);
+    margin-bottom: clamp(0.5rem, 0.8vw, 0.75rem);
+}
+
+.feature-description {
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+    line-height: 1.6;
+}
+
+/* Difficulty Section */
+.difficulty-section {
+    padding: clamp(3rem, 5vw, 6rem) 0;
+}
+
+.difficulty-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: clamp(1.5rem, 2vw, 2rem);
+}
+
+.difficulty-card {
+    padding: clamp(1.5rem, 2vw, 2.5rem) clamp(1.5rem, 2vw, 2rem);
+    border-radius: clamp(12px, 1.5vw, 16px);
+}
+
+.difficulty-badge {
+    padding: clamp(0.4rem, 0.8vw, 0.5rem) clamp(0.8rem, 1.2vw, 1rem);
+    font-size: clamp(0.8rem, 1vw, 0.9rem);
+    margin-bottom: clamp(0.75rem, 1vw, 1rem);
+}
+
+.difficulty-title {
+    font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+    margin-bottom: clamp(0.5rem, 0.8vw, 0.75rem);
+}
+
+.difficulty-desc {
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+    margin-bottom: clamp(1.5rem, 2vw, 2rem);
+    line-height: 1.6;
+}
+
+.difficulty-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding-top: clamp(1rem, 1.5vw, 1.5rem);
+}
+
+.difficulty-number {
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    margin-bottom: 0.25rem;
+}
+
+.difficulty-label {
+    font-size: clamp(0.8rem, 1vw, 0.85rem);
+}
+
+/* CTA Section */
+.cta-section {
+    padding: clamp(2rem, 4vw, 4rem) 0;
+}
+
+.cta-card {
+    padding: clamp(2rem, 4vw, 4rem);
+    border-radius: clamp(16px, 2vw, 24px);
+    text-align: center;
+}
+
+.cta-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: clamp(0.75rem, 1.5vw, 1rem);
+    line-height: 1.2;
+}
+
+.cta-description {
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+    margin-bottom: clamp(1.5rem, 2.5vw, 2rem);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+/* ======================
+   Profile Page Responsive Styles
+   ====================== */
+
+.profile-page {
+    padding: clamp(1.5rem, 3vw, 3rem) 0 clamp(3rem, 6vw, 6rem);
+}
+
+.profile-page .container {
+    width: 100%;
+    padding: 0 clamp(0.5rem, 1.5vw, 1.5rem);
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: clamp(1.5rem, 3vw, 3rem);
+}
+
+.page-title {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin-bottom: clamp(0.75rem, 1.5vw, 1rem);
+    line-height: 1.2;
+    word-wrap: break-word;
+}
+
+.page-description {
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: clamp(1rem, 2vw, 2rem);
+    margin-bottom: 2rem;
+}
+
+.profile-card {
+    padding: clamp(1.5rem, 2vw, 2rem);
+    border-radius: clamp(12px, 1.5vw, 16px);
+}
+
+.profile-header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: clamp(1rem, 1.5vw, 1.5rem);
+    align-items: center;
+    margin-bottom: clamp(1.5rem, 2vw, 2rem);
+}
+
+.profile-avatar {
+    width: clamp(60px, 8vw, 80px);
+    height: clamp(60px, 8vw, 80px);
+    border-radius: clamp(15px, 2vw, 20px);
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.profile-avatar svg {
+    width: clamp(30px, 4vw, 40px);
+    height: clamp(30px, 4vw, 40px);
+}
+
+.profile-info h2 {
+    font-size: clamp(1.3rem, 2vw, 1.8rem);
+    margin-bottom: clamp(0.25rem, 0.5vw, 0.5rem);
+    word-wrap: break-word;
+}
+
+.profile-info p {
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(1rem, 1.5vw, 2rem);
+    text-align: center;
+}
+
+.profile-stat-number {
+    font-size: clamp(2rem, 3vw, 3rem);
+    margin-bottom: clamp(0.25rem, 0.5vw, 0.5rem);
+    line-height: 1;
+}
+
+.profile-stat-label {
+    font-size: clamp(0.8rem, 1vw, 0.9rem);
+}
+
+.progress-card {
+    padding: clamp(1.5rem, 2vw, 2rem);
+}
+
+.circular-progress {
+    width: clamp(150px, 20vw, 200px);
+    height: clamp(150px, 20vw, 200px);
+    margin: 0 auto clamp(1.5rem, 2vw, 2rem);
+}
+
+.progress-ring {
+    width: 100%;
+    height: 100%;
+}
+
+.progress-ring-bg,
+.progress-ring-fill {
+    cx: 50%;
+    cy: 50%;
+    r: clamp(40px, 5vw, 45px);
+}
+
+.progress-number {
+    font-size: clamp(2rem, 3vw, 3rem);
+    display: block;
+}
+
+.progress-label {
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+}
+
+.progress-message {
+    font-size: clamp(1rem, 1.5vw, 1.1rem);
+}
+
+.achievements-card {
+    padding: clamp(1.5rem, 2vw, 2rem);
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+    gap: clamp(1rem, 1.5vw, 1.5rem);
+}
+
+.achievement {
+    padding: clamp(1rem, 1.5vw, 1.5rem);
+    border-radius: clamp(10px, 1.2vw, 12px);
+    text-align: center;
+}
+
+.achievement-icon {
+    font-size: clamp(2rem, 3vw, 3rem);
+    margin-bottom: clamp(0.5rem, 0.8vw, 1rem);
+}
+
+.achievement-info h4 {
+    font-size: clamp(1rem, 1.3vw, 1.1rem);
+    margin-bottom: clamp(0.25rem, 0.5vw, 0.5rem);
+}
+
+.achievement-info p {
+    font-size: clamp(0.8rem, 1vw, 0.9rem);
+}
+
+.difficulty-breakdown-card {
+    padding: clamp(1.5rem, 2vw, 2rem);
+}
+
+.difficulty-bars {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1rem, 1.5vw, 1.5rem);
+}
+
+.difficulty-bar-header {
+    margin-bottom: clamp(0.5rem, 0.8vw, 0.75rem);
+}
+
+.difficulty-label {
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+    font-weight: 700;
+}
+
+.difficulty-count {
+    font-size: clamp(0.8rem, 1vw, 0.9rem);
+}
+
+.progress-bar {
+    height: clamp(10px, 1.2vw, 12px);
+}
+
+.recent-activity-card {
+    padding: clamp(1.5rem, 2vw, 2rem);
+}
+
+.activity-list {
+    max-height: clamp(250px, 30vh, 300px);
+    overflow-y: auto;
+}
+
+.activity-item {
+    padding: clamp(0.75rem, 1vw, 1rem);
+    border-radius: clamp(8px, 1vw, 8px);
+    margin-bottom: clamp(0.75rem, 1vw, 1rem);
+}
+
+.activity-title {
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+    margin-bottom: clamp(0.25rem, 0.5vw, 0.25rem);
+}
+
+.activity-time {
+    font-size: clamp(0.75rem, 0.9vw, 0.85rem);
+}
+
+.no-activity {
+    padding: clamp(2rem, 3vw, 3rem) clamp(1rem, 1.5vw, 1rem);
+}
+
+.actions-card {
+    margin-top: clamp(1.5rem, 2vw, 2rem);
+    padding: clamp(1.5rem, 2vw, 2rem);
+    border-radius: clamp(12px, 1.5vw, 16px);
+    text-align: center;
+}
+
+#reset-progress-btn {
+    min-width: 200px;
+    padding: clamp(0.75rem, 1.2vw, 1rem) clamp(1.5rem, 2vw, 2rem);
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+}
+
+/* ======================
+   Responsive Breakpoints for Both Pages
+   ====================== */
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+    }
+    
+    .hero-visual {
+        order: -1;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+    
+    .stats-row {
+        justify-content: center;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .profile-header {
+        grid-template-columns: 1fr;
+        text-align: center;
+        justify-items: center;
+    }
+    
+    .profile-stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .achievements-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Large Mobile (576px - 767px) */
+@media (max-width: 767px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-description {
+        font-size: 1.1rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-large {
+        width: 100%;
+        max-width: 300px;
+        justify-content: center;
+    }
+    
+    .stats-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        max-width: 300px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .difficulty-cards {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+    
+    .cta-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .cta-title {
+        font-size: 2rem;
+    }
+    
+    /* Profile Page */
+    .profile-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto 2rem;
+    }
+    
+    .profile-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .circular-progress {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+/* Small Mobile (320px - 575px) */
+@media (max-width: 575px) {
+    .hero-section {
+        padding: 1.5rem 0 3rem;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+        line-height: 1.2;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+    
+    .badge-premium {
+        margin-bottom: 1rem;
+    }
+    
+    .stats-row {
+        gap: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .stat-label {
+        font-size: 0.8rem;
+    }
+    
+    .code-window {
+        margin: 0 -0.5rem;
+    }
+    
+    .section-header {
+        margin-bottom: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .section-description {
+        font-size: 1rem;
+        padding: 0 0.5rem;
+    }
+    
+    .feature-card {
+        padding: 1.25rem;
+    }
+    
+    .feature-title {
+        font-size: 1.1rem;
+    }
+    
+    .feature-description {
+        font-size: 0.9rem;
+    }
+    
+    .difficulty-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .difficulty-title {
+        font-size: 1.3rem;
+    }
+    
+    .difficulty-desc {
+        font-size: 0.95rem;
+    }
+    
+    .cta-title {
+        font-size: 1.8rem;
+    }
+    
+    .cta-description {
+        font-size: 1.1rem;
+    }
+    
+    /* Profile Page */
+    .profile-page {
+        padding: 1rem 0 3rem;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+        padding: 0 0.5rem;
+    }
+    
+    .page-description {
+        font-size: 1rem;
+        padding: 0 0.5rem;
+    }
+    
+    .profile-card {
+        padding: 1.25rem;
+    }
+    
+    .profile-header {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .profile-avatar {
+        width: 70px;
+        height: 70px;
+        margin: 0 auto;
+    }
+    
+    .profile-info h2 {
+        font-size: 1.3rem;
+    }
+    
+    .profile-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.75rem;
+    }
+    
+    .profile-stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .profile-stat-label {
+        font-size: 0.8rem;
+    }
+    
+    .progress-card {
+        padding: 1.5rem;
+    }
+    
+    .circular-progress {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .progress-number {
+        font-size: 2rem;
+    }
+    
+    .progress-label {
+        font-size: 0.9rem;
+    }
+    
+    .achievements-card {
+        padding: 1.5rem;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+    
+    .achievement {
+        padding: 1rem;
+    }
+    
+    .achievement-icon {
+        font-size: 2.5rem;
+    }
+    
+    .achievement-info h4 {
+        font-size: 1rem;
+    }
+    
+    .achievement-info p {
+        font-size: 0.85rem;
+    }
+    
+    .difficulty-breakdown-card,
+    .recent-activity-card {
+        padding: 1.5rem;
+    }
+    
+    .actions-card {
+        padding: 1.5rem;
+        margin-top: 1.5rem;
+    }
+    
+    #reset-progress-btn {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/* Extra Small Mobile (max-width: 360px) */
+@media (max-width: 360px) {
+    .hero-title {
+        font-size: 1.6rem;
+    }
+    
+    .hero-description {
+        font-size: 0.95rem;
+    }
+    
+    .btn-large {
+        font-size: 0.9rem;
+        padding: 0.75rem 1rem;
+    }
+    
+    .stat-number {
+        font-size: 1.6rem;
+    }
+    
+    .feature-card {
+        padding: 1rem;
+    }
+    
+    .difficulty-card {
+        padding: 1.25rem 0.75rem;
+    }
+    
+    .profile-stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .profile-stat {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.5rem 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .profile-stat:last-child {
+        border-bottom: none;
+    }
+    
+    .profile-stat-number {
+        font-size: 1.5rem;
+        margin-bottom: 0;
+    }
+    
+    .profile-stat-label {
+        font-size: 0.85rem;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Landscape Mode */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        padding: 1rem 0;
+    }
+    
+    .hero-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-description {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero-buttons {
+        margin-bottom: 1.5rem;
+    }
+    
+    .stats-row {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+    
+    .profile-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
+    .profile-card {
+        grid-column: span 2;
+    }
+    
+    .achievements-card {
+        grid-column: span 2;
+    }
+    
+    .activity-list {
+        max-height: 200px;
+    }
+}
+
+/* High DPI Screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .hero-title,
+    .section-title,
+    .page-title,
+    .cta-title {
+        font-weight: 800;
+    }
+    
+    .gradient-text {
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+    
+    .profile-stat-number,
+    .progress-number,
+    .difficulty-number {
+        font-weight: 950;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .hero-section,
+    .features-section,
+    .difficulty-section,
+    .cta-section {
+        padding: 1rem 0 !important;
+    }
+    
+    .hero-visual,
+    .hero-buttons,
+    .actions-card {
+        display: none !important;
+    }
+    
+    .profile-avatar,
+    .achievement-icon {
+        filter: grayscale(100%);
+    }
+    
+    .circular-progress {
+        border: 2px solid #000;
+        border-radius: 50%;
+    }
+    
+    .progress-ring-fill {
+        stroke: black !important;
+    }
+}

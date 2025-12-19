@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة CodeMaster - تطوير مهارات البرمجة</title>
+    <link rel="stylesheet" href="/static/css/modern-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-background">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <nav class="modern-navbar glass-effect">
+        <div class="container nav-container">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <span class="code-symbol">&lt;/&gt;</span>
+                </div>
+                <h1 class="logo-text">CodeMaster</h1>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link active">الرئيسية</a>
+                <a href="/challenges" class="nav-link">التحديات</a>
+                <a href="/profile" class="nav-link">ملفي</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text animate-fade-in">
+                    <div class="badge-premium">
+                        <span class="badge-icon">✨</span>
+                        <span>منصة تطوير مهارات البرمجة</span>
+                    </div>
+                    <h1 class="hero-title">
+                        طور مهاراتك في
+                        <span class="gradient-text">Python</span>
+                    </h1>
+                    <p class="hero-description">
+                        انضم إلى آلاف المبرمجين الذين يطورون مهاراتهم من خلال حل التحديات البرمجية المتدرجة
+                        من المستوى المبتدئ إلى المتقدم
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="/challenges" class="btn btn-primary btn-large">
+                            <span>ابدأ التعلم الآن</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                        <a href="#features" class="btn btn-secondary btn-large">
+                            <span>اكتشف المزيد</span>
+                        </a>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <div class="stat-number" id="total-challenges-home">25</div>
+                            <div class="stat-label">تحدي برمجي</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">1200+</div>
+                            <div class="stat-label">نقطة متاحة</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">مستويات صعوبة</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual animate-float">
+                    <div class="code-window glass-effect">
+                        <div class="window-header">
+                            <div class="window-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <div class="window-title">challenge.py</div>
+                        </div>
+                        <div class="code-content">
+                            <pre><code><span class="code-keyword">def</span> <span class="code-function">fibonacci</span>(<span class="code-param">n</span>):
+    <span class="code-comment"># كتابة الحل هنا</span>
+    <span class="code-keyword">if</span> n <= <span class="code-number">1</span>:
+        <span class="code-keyword">return</span> [<span class="code-number">0</span>] <span class="code-keyword">if</span> n == <span class="code-number">0</span> <span class="code-keyword">else</span> [<span class="code-number">0</span>, <span class="code-number">1</span>]
+    
+    result = [<span class="code-number">0</span>, <span class="code-number">1</span>]
+    <span class="code-keyword">for</span> i <span class="code-keyword">in</span> <span class="code-function">range</span>(<span class="code-number">2</span>, n):
+        result.<span class="code-function">append</span>(result[i-<span class="code-number">1</span>] + result[i-<span class="code-number">2</span>])
+    
+    <span class="code-keyword">return</span> result</code></pre>
+                        </div>
+                        <div class="success-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span>تم الحل بنجاح</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">لماذا <span class="gradient-text">CodeMaster</span>؟</h2>
+                <p class="section-description">منصة متكاملة لتطوير مهاراتك البرمجية بطريقة احترافية</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass-effect">
+                    <div class="feature-icon-wrapper purple">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">محرر أكواد احترافي</h3>
+                    <p class="feature-description">محرر أكواد متقدم مع تلوين تلقائي للأكواد وميزات مساعدة للكتابة</p>
+                </div>
+
+                <div class="feature-card glass-effect">
+                    <div class="feature-icon-wrapper blue">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">تنفيذ فوري</h3>
+                    <p class="feature-description">اختبر حلولك واحصل على نتائج فورية مع تفاصيل دقيقة عن الأداء</p>
+                </div>
+
+                <div class="feature-card glass-effect">
+                    <div class="feature-icon-wrapper green">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">تتبع التقدم</h3>
+                    <p class="feature-description">راقب إنجازاتك واجمع النقاط مع كل تحدي تكمله بنجاح</p>
+                </div>
+
+                <div class="feature-card glass-effect">
+                    <div class="feature-icon-wrapper orange">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">تحديات متدرجة</h3>
+                    <p class="feature-description">من المبتدئ إلى المتقدم - مسار تعليمي مدروس يناسب جميع المستويات</p>
+                </div>
+
+                <div class="feature-card glass-effect">
+                    <div class="feature-icon-wrapper pink">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">تعلم بدون قيود</h3>
+                    <p class="feature-description">تدرب متى شئت وفي أي وقت يناسبك بدون أي قيود زمنية</p>
+                </div>
+
+                <div class="feature-card glass-effect">
+                    <div class="feature-icon-wrapper cyan">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">تحديات واقعية</h3>
+                    <p class="feature-description">حل مشاكل برمجية حقيقية تساعدك في تطوير مهاراتك العملية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="difficulty-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">مستويات <span class="gradient-text">التحديات</span></h2>
+                <p class="section-description">اختر المستوى المناسب لك وابدأ رحلتك التعليمية</p>
+            </div>
+            <div class="difficulty-cards">
+                <div class="difficulty-card glass-effect beginner">
+                    <div class="difficulty-badge">مبتدئ</div>
+                    <h3 class="difficulty-title">ابدأ من هنا</h3>
+                    <p class="difficulty-desc">تعلم الأساسيات وحل مشاكل بسيطة</p>
+                    <div class="difficulty-stats">
+                        <div class="difficulty-stat">
+                            <div class="difficulty-number">8</div>
+                            <div class="difficulty-label">تحديات</div>
+                        </div>
+                        <div class="difficulty-stat">
+                            <div class="difficulty-number">10-20</div>
+                            <div class="difficulty-label">نقطة</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="difficulty-card glass-effect intermediate">
+                    <div class="difficulty-badge">متوسط</div>
+                    <h3 class="difficulty-title">طور مهاراتك</h3>
+                    <p class="difficulty-desc">تحديات متوسطة لتعزيز فهمك</p>
+                    <div class="difficulty-stats">
+                        <div class="difficulty-stat">
+                            <div class="difficulty-number">9</div>
+                            <div class="difficulty-label">تحديات</div>
+                        </div>
+                        <div class="difficulty-stat">
+                            <div class="difficulty-number">25-40</div>
+                            <div class="difficulty-label">نقطة</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="difficulty-card glass-effect advanced">
+                    <div class="difficulty-badge">متقدم</div>
+                    <h3 class="difficulty-title">أصبح خبيراً</h3>
+                    <p class="difficulty-desc">تحديات معقدة للمحترفين</p>
+                    <div class="difficulty-stats">
+                        <div class="difficulty-stat">
+                            <div class="difficulty-number">8</div>
+                            <div class="difficulty-label">تحديات</div>
+                        </div>
+                        <div class="difficulty-stat">
+                            <div class="difficulty-number">50-70</div>
+                            <div class="difficulty-label">نقطة</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card glass-effect">
+                <h2 class="cta-title">جاهز لبدء التحدي؟</h2>
+                <p class="cta-description">انضم الآن وابدأ رحلتك في تطوير مهاراتك البرمجية</p>
+                <a href="/challenges" class="btn btn-primary btn-large btn-glow">
+                    <span>ابدأ الآن مجاناً</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="modern-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <span class="code-symbol">&lt;/&gt;</span>
+                    </div>
+                    <span class="logo-text">CodeMaster</span>
+                </div>
+                <p class="footer-text">منصة تطوير مهارات البرمجة - بناها المبرمجون للمبرمجين</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CodeMaster. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/home.js"></script>
+</body>
+</html>
