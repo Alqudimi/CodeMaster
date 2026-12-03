@@ -11,7 +11,7 @@ statsmodels==0.14.2
 opencv-python==4.10.0.84
 nltk==3.9.1
 textblob==0.18.0.post0
-shap==0.46.0
+shap==0.54.1
 pydicom==3.0.1
 tweepy==4.14.0
 requests==2.32.3
